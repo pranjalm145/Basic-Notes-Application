@@ -4,7 +4,7 @@ const Editpopup = ({id,value,data,setData,show}) => {
   const [modifiedDesc, setModifiedDesc] = useState('');
   function handleUpdate(e,id){
     e.preventDefault();
-    axios.patch(`http://localhost:3000/api/notes/${id}`,{
+    axios.patch(`https://basic-notes-application.onrender.com/api/notes/${id}`,{
       description: modifiedDesc
     })
     .then((res)=>{

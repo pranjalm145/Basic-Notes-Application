@@ -6,7 +6,7 @@ import AllNotes from './components/AllNotes'
 const App = () => {
   const [data, setData] = useState([]);
   function fetchAllNotes(){
-    axios.get('http://localhost:3000/api/notes')
+    axios.get('https://basic-notes-application.onrender.com/api/notes')
     .then((res)=>setData(res.data.note))
   }
   useEffect(()=>{

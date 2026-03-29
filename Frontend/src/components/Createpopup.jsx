@@ -7,7 +7,7 @@ const Createpopup = ({setOpencreatepopup,data,setData}) => {
     function handleCreate(e){
       e.preventDefault();
       const {title,description} = e.target.elements;
-      axios.post("http://localhost:3000/api/notes",{
+      axios.post("https://basic-notes-application.onrender.com/api/notes",{
         title: title.value,
         description: description.value
       })

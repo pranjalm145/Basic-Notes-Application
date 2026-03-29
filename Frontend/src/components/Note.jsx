@@ -5,7 +5,7 @@ import axios from 'axios'
 const Note = ({id,value,data,setData,show}) => {
   const [editpopup, setEditpopup] = useState(false);
   function handleDelete(id){
-    axios.delete(`http://localhost:3000/api/notes/${id}`)
+    axios.delete(`https://basic-notes-application.onrender.com/api/notes/${id}`)
     .then((res)=>{
       const updatedData = data.filter((note)=>{
         return res.data.deletedNote._id !== note._id;
