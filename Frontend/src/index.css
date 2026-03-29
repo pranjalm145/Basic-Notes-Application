@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #e0e0e0;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+    background-color: #1e1e1e;
+}
+.main{
+  display: flex;
+}
+.side-nav{
+  width: 10rem;
+  height: 100vh;
+  border-right: 1px solid rgb(78, 78, 78);
+  border-radius: 0.7rem;
+  padding-inline: 2rem;
+  padding-block: 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 3rem;
+}
+.side-nav h3{
+  font-weight: 500;
+}
+.create-btn{
+  width: 1rem;
+  height: 1rem;
+  padding: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.create-btn:active{
+  scale: 0.95;
+}
+.all-notes{
+  padding-inline: 1.5rem;
+  padding-block: 2rem;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.notes{
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.note{
+  height: 11rem;
+  width: 15rem;
+  background-color: #727272;
+  border-radius: 0.7rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.note-btns{
+  display: flex;
+  gap: 0.2rem;
+}
+.note-btns button{
+  color: #000;
+  padding: 0.5rem 0.7rem;
+}
+.create-popup{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 20rem;
+  height: 15rem;
+  background-color: #101010;
+  border-radius: 1rem;
+  text-align: center;
+  padding-block: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.create-popup input{
+  width: fit-content;
+}
+.create-popup button{
+  width: fit-content;
+  color: #fbfbfb;
+  background-color: #3eb172;
+  border: none;
+  padding-inline: 1.5rem;
+  padding-block: 0.5rem;
+  border-radius: 0.7rem;
+  cursor: pointer;
+}
+.create-popup button:active{
+  scale: 0.95;
+}
+input{
+  color: #000;
+}
